@@ -1,0 +1,52 @@
+es imporatnte tener el IDLE de python en nuestra pc como tambien las siguientes dependencias instaldas:
+
+ESTAS SON PARA WINDOWS 
+# Verificar Python instalado
+python --version
+
+# Instalar librerías necesarias
+pip install matplotlib numpy pandas
+
+# Si hay errores con pip:
+python -m pip install --upgrade pip
+
+# Instalar individualmente si falla:
+pip install matplotlib
+pip install numpy
+pip install pandas
+
+
+PARA LINUX:
+# Usar pip3 en algunos sistemas
+pip3 install matplotlib numpy pandas
+
+# O con python3 explícito:
+python3 -m pip install matplotlib numpy pandas
+
+PARA LA EJECUCION: en linux
+python -m venv sim
+··de esta manera podemos ejecutar con el comando 
+python buses_simulacion.py
+python loteria_simulador.py
+python videos_simulador.py
+
+
+
+EN WINDOWS PARA EJECUTAR
+# 1. Abrir CMD como administrador (opcional)
+# Buscar "cmd" en inicio, botón derecho → "Ejecutar como administrador"
+
+# 2. Navegar a tu carpeta
+cd C:\Users\KB\Desktop\tu_proyecto
+
+# 3. Activar entorno virtual (si tienes sim/)
+sim\Scripts\activate
+
+# 4. Instalar dependencias (si no están)
+pip install matplotlib numpy pandas
+
+# 5. Ejecutar aplicación
+python loteria.py
+# o
+python video_tienda.py
+
